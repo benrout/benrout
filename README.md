@@ -1,14 +1,13 @@
 # 👋 Hi there
 
-I'm Ben and I'm a Lead Software Engineer at [JPMorgan Chase & Co.](https://www.jpmorganchase.com/).
+I'm Ben and I'm Lead full-stack engineer with 8 years’ experience building AI products end to end, from LLM-powered chat apps and data-heavy APIs to polished, real-time interfaces and complex data visualisation. Currently leading engineering on award-winning AI tools in Asset & Wealth Management at [JPMorgan Chase & Co.](https://www.jpmorganchase.com/).
+
 
 ## 🚀 Skills
-I specialise UI development and AI/ML integration. I have experience with following programming languages and technologies:
-- ReactJS
-- JavaScript
 - TypeScript
 - Python
 - NodeJS
+- ReactJS
 - GraphQL
 
 ## 📫 Contact
