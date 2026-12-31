@@ -13,6 +13,8 @@ I currently lead engineering on award-winning AI tools in Asset & Wealth Managem
 
 **Babylon Health** · Senior Software Engineer · 2020 – 2023
 - Led engineering on the clinician-facing product for an AI system that turned live consultation audio into clinical notes in real time
+- Built real-time, multimodal interfaces handling streaming data and complex asynchronous states in a highly regulated environment
+- Oversaw production reliability, from monitoring and alerting to automated testing and a Content Security Policy
 
 **Sysdoc** · Software Engineer · 2018 – 2020
 - Built enterprise web apps in React and TypeScript
@@ -37,18 +39,3 @@ I currently lead engineering on award-winning AI tools in Asset & Wealth Managem
 ## 📫 Contact
 
 Feel free to reach out and say "Hey!" on [LinkedIn](https://www.linkedin.com/in/benadamrout).
-
-<!--
-**benrout/benrout** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
