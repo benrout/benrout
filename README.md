@@ -23,6 +23,16 @@ I currently lead engineering on award-winning AI tools in Asset & Wealth Managem
 **Bechtel** · Mechanical Engineer · 2015 – 2018
 - Worked on systems integration for London's Elizabeth Line, where automating workflows sparked my move into software
 
+## 🛠️ Projects
+
+**[streamloom](https://github.com/benrout/streamloom)** · TypeScript, React
+- A streaming UI library for AI agents that picks up exactly where it left off after a dropped connection
+- Handles tool approvals made offline, parallel tools and interrupts, and is tested against 500 simulated faulty networks
+
+**[filing-evals](https://github.com/benrout/filing-evals)** · Python, Claude API
+- Tests whether AI agents answer questions about company filings correctly, and whether the evidence they cite backs it up
+- On the 25 harder questions, Claude Sonnet 5.6 got 100% right with evidence, against 72% for Haiku 4.5 from 2025
+
 ## 🚀 Skills
 
 - **AI/LLM:** Anthropic and OpenAI APIs, tool calling, agents, agent skills, streaming, prompt engineering
