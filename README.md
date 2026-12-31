@@ -25,7 +25,7 @@ I currently lead engineering on award-winning AI tools in Asset & Wealth Managem
 
 ## 🛠️ Projects
 
-**[streamloom](https://github.com/benrout/streamloom)** · TypeScript, React
+**[streamloom](https://github.com/benrout/streamloom)** · TypeScript, React · [Try the live demo](https://benrout.github.io/streamloom/)
 - A streaming UI library for AI agents that picks up exactly where it left off after a dropped connection
 - Handles tool approvals made offline, parallel tools and interrupts, and is tested against 500 simulated faulty networks
 
