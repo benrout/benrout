@@ -25,10 +25,6 @@ I currently lead engineering on award-winning AI tools in Asset & Wealth Managem
 
 ## 🛠️ Projects
 
-**[streamloom](https://github.com/benrout/streamloom)** · TypeScript, React · [Try the live demo](https://benrout.github.io/streamloom/)
-- A streaming UI library for AI agents that picks up exactly where it left off after a dropped connection
-- Handles tool approvals made offline, parallel tools and interrupts, and is tested against 500 simulated faulty networks
-
 **[filing-evals](https://github.com/benrout/filing-evals)** · Python, Claude API
 - Tests whether AI agents answer questions about company filings correctly, and whether the evidence they cite backs it up
 - On the 25 harder questions, Claude Sonnet 5.6 got 100% right with evidence, against 72% for Haiku 4.5 from 2025
@@ -36,6 +32,10 @@ I currently lead engineering on award-winning AI tools in Asset & Wealth Managem
 **[health-evidence](https://github.com/benrout/health-evidence)** · Python, MCP
 - An MCP server that lets an AI assistant answer questions about Apple Health data, and says how strong the evidence is
 - On a trap where two numbers just drift together, Claude Haiku 5.5 was right for 19 of 20 made-up people with it, against 1 of 20 with a plain database tool
+
+**[streamloom](https://github.com/benrout/streamloom)** · TypeScript, React · [Try the live demo](https://benrout.github.io/streamloom/)
+- A streaming UI library for AI agents that picks up exactly where it left off after a dropped connection
+- Handles tool approvals made offline, parallel tools and interrupts, and is tested against 500 simulated faulty networks
 
 ## 🚀 Skills
 
